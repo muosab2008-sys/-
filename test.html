@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار المهنة - مهنتي تبوك</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="home.html" class="logo">
+                    <span class="logo-icon">🎯</span>
+                    <span>مهنتي تبوك</span>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="home.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="home.html#specializations" class="nav-link">التخصصات</a></li>
+                    <li><a href="home.html#workshop" class="nav-link">ورش العمل</a></li>
+                    <li><a href="home.html#contact" class="nav-link">تواصل معنا</a></li>
+                    <li class="user-menu" id="userMenu"></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Test Section -->
+    <section class="test-section">
+        <div class="container">
+            <div class="test-container" id="testContainer">
+                <!-- Welcome Screen -->
+                <div class="test-welcome" id="welcomeScreen">
+                    <div class="test-icon-large">🎯</div>
+                    <h1>اختبار تحديد المسار المهني</h1>
+                    <p class="test-description">
+                        اكتشف التخصص المهني المناسب لك من خلال الإجابة على 12 سؤالاً مصممة بعناية لتحليل ميولك واهتماماتك المهنية بدقة عالية.
+                    </p>
+                    <div class="test-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">⏱️</span>
+                            <div>
+                                <strong>10-15 دقيقة</strong>
+                                <p>مدة الاختبار</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">📊</span>
+                            <div>
+                                <strong>تحليل دقيق</strong>
+                                <p>نتائج موثوقة</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🎓</span>
+                            <div>
+                                <strong>توصيات مخصصة</strong>
+                                <p>حسب اهتماماتك</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-primary btn-large btn-animated" id="startTestBtn">
+                        <span>ابدأ الاختبار الآن</span>
+                        <span class="btn-arrow">←</span>
+                    </button>
+                </div>
+
+                <!-- Questions Screen -->
+                <div class="test-questions" id="questionsScreen" style="display: none;">
+                    <div class="test-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="progress-text">
+                            <span>السؤال <span id="currentQuestion">1</span> من 12</span>
+                            <span id="progressPercent">8%</span>
+                        </div>
+                    </div>
+
+                    <div class="question-card" id="questionCard">
+                        <h2 class="question-title" id="questionTitle"></h2>
+                        <div class="question-options" id="questionOptions"></div>
+                        <div class="question-navigation">
+                            <button class="btn-secondary" id="prevBtn" style="display: none;">السابق</button>
+                            <button class="btn-primary" id="nextBtn" disabled>التالي</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results Screen -->
+                <div class="test-results" id="resultsScreen" style="display: none;">
+                    <div class="results-header">
+                        <div class="results-icon">🎉</div>
+                        <h1>نتيجة الاختبار</h1>
+                        <p>تم تحليل إجاباتك بنجاح</p>
+                    </div>
+
+                    <div class="results-content" id="resultsContent"></div>
+
+                    <div class="results-actions">
+                        <button class="btn-primary" id="retakeBtn">إعادة الاختبار</button>
+                        <a href="home.html" class="btn-secondary">العودة للرئيسية</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="test.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - مهنتي تبوك</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-background">
+            <div class="auth-shape shape-1"></div>
+            <div class="auth-shape shape-2"></div>
+            <div class="auth-shape shape-3"></div>
+        </div>
+        
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="auth-logo">
+                    <div class="logo-icon">🎯</div>
+                    <h1>مهنتي </h1>
+                </div>
+                <p>منصة التوجيه المهني الرائدة في تبوك</p>
+            </div>
+
+            <!-- Login Form -->
+            <div class="auth-form" id="loginForm">
+                <h2>تسجيل الدخول</h2>
+                <form id="loginFormElement">
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">📧</span>
+                            البريد الإلكتروني
+                        </label>
+                        <input type="email" id="loginEmail" placeholder="أدخل بريدك الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">🔒</span>
+                            كلمة المرور
+                        </label>
+                        <input type="password" id="loginPassword" placeholder="أدخل كلمة المرور" required>
+                    </div>
+                    <!-- Added forgot password link -->
+                    <div class="forgot-password-link">
+                        <a href="#" id="showForgotPassword">نسيت كلمة المرور؟</a>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block btn-animated">
+                        <span>تسجيل الدخول</span>
+                        <span class="btn-arrow">←</span>
+                    </button>
+                    <div class="form-message" id="loginMessage"></div>
+                </form>
+                <p class="auth-switch">
+                    ليس لديك حساب؟ <a href="#" id="showRegister">سجل الآن</a>
+                </p>
+            </div>
+
+            <!-- Register Form -->
+            <div class="auth-form" id="registerForm" style="display: none;">
+                <h2>إنشاء حساب جديد</h2>
+                <form id="registerFormElement">
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">👤</span>
+                            الاسم الكامل
+                        </label>
+                        <input type="text" id="registerName" placeholder="أدخل اسمك الكامل" required>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">📧</span>
+                            البريد الإلكتروني
+                        </label>
+                        <input type="email" id="registerEmail" placeholder="أدخل بريدك الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">📱</span>
+                            رقم الجوال
+                        </label>
+                        <input type="tel" id="registerPhone" placeholder="05xxxxxxxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">🔒</span>
+                            كلمة المرور
+                        </label>
+                        <input type="password" id="registerPassword" placeholder="أدخل كلمة المرور" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">✓</span>
+                            تأكيد كلمة المرور
+                        </label>
+                        <input type="password" id="registerPasswordConfirm" placeholder="أعد إدخال كلمة المرور" required>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block btn-animated">
+                        <span>إنشاء حساب</span>
+                        <span class="btn-arrow">←</span>
+                    </button>
+                    <div class="form-message" id="registerMessage"></div>
+                </form>
+                <p class="auth-switch">
+                    لديك حساب بالفعل؟ <a href="#" id="showLogin">سجل الدخول</a>
+                </p>
+            </div>
+
+            <!-- Added Forgot Password Form -->
+            <div class="auth-form" id="forgotPasswordForm" style="display: none;">
+                <h2>استعادة كلمة المرور</h2>
+                <p class="forgot-password-description">أدخل بريدك الإلكتروني وسنرسل لك كود التحقق</p>
+                <form id="forgotPasswordFormElement">
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">📧</span>
+                            البريد الإلكتروني
+                        </label>
+                        <input type="email" id="forgotEmail" placeholder="أدخل بريدك الإلكتروني" required>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block btn-animated">
+                        <span>إرسال كود التحقق</span>
+                        <span class="btn-arrow">←</span>
+                    </button>
+                    <div class="form-message" id="forgotMessage"></div>
+                </form>
+                <p class="auth-switch">
+                    تذكرت كلمة المرور؟ <a href="#" id="backToLogin">تسجيل الدخول</a>
+                </p>
+            </div>
+
+            <!-- Added Verification Code Form -->
+            <div class="auth-form" id="verifyCodeForm" style="display: none;">
+                <h2>التحقق من الكود</h2>
+                <p class="forgot-password-description">أدخل كود التحقق المرسل إلى بريدك الإلكتروني</p>
+                <form id="verifyCodeFormElement">
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">🔢</span>
+                            كود التحقق
+                        </label>
+                        <input type="text" id="verificationCode" placeholder="أدخل الكود المكون من 6 أرقام" required maxlength="6">
+                    </div>
+                    <button type="submit" class="btn-primary btn-block btn-animated">
+                        <span>تحقق</span>
+                        <span class="btn-arrow">←</span>
+                    </button>
+                    <div class="form-message" id="verifyMessage"></div>
+                </form>
+                <p class="auth-switch">
+                    لم يصلك الكود؟ <a href="#" id="resendCode">إعادة الإرسال</a>
+                </p>
+            </div>
+
+            <!-- Added Reset Password Form -->
+            <div class="auth-form" id="resetPasswordForm" style="display: none;">
+                <h2>إنشاء كلمة مرور جديدة</h2>
+                <form id="resetPasswordFormElement">
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">🔒</span>
+                            كلمة المرور الجديدة
+                        </label>
+                        <input type="password" id="newPassword" placeholder="أدخل كلمة المرور الجديدة" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <span class="label-icon">✓</span>
+                            تأكيد كلمة المرور
+                        </label>
+                        <input type="password" id="newPasswordConfirm" placeholder="أعد إدخال كلمة المرور" required>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block btn-animated">
+                        <span>تغيير كلمة المرور</span>
+                        <span class="btn-arrow">←</span>
+                    </button>
+                    <div class="form-message" id="resetMessage"></div>
+                </form>
+            </div>
+        </div>
+        
+        <div class="auth-footer">
+            <p>© 2025 مهنتي تبوك - جميع الحقوق محفوظة</p>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

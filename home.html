@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مهنتي  | اكتشف مسارك المهني</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">
+                    <span class="logo-icon">🎯</span>
+                    <span>مهنتي تبوك</span>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                    <li><a href="#specializations" class="nav-link">التخصصات</a></li>
+                    <li><a href="#workshop" class="nav-link">ورش العمل</a></li>
+                    <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+                    <li><a href="test.html" class="btn-primary btn-nav">ابدأ الاختبار</a></li>
+                    <li class="user-menu" id="userMenu"></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slideshow">
+            <div class="hero-slide active">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&h=600&fit=crop" alt="تبوك">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="hero-badge">مرحباً بك في</div>
+                    <h1 class="hero-title animate-fade-in">تبوك</h1>
+                    <p class="hero-subtitle animate-fade-in-delay">اكتشف مسارك المهني المثالي مع أفضل منصة توجيه مهني</p>
+                    <a href="test.html" class="btn-hero">
+                        <span>ابدأ اختبار المهنة</span>
+                        <span class="btn-icon">→</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1200&h=600&fit=crop" alt="التخصصات المهنية">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title">استكشف التخصصات المهنية</h1>
+                    <p class="hero-subtitle">أكثر من 6 تخصصات مختلفة</p>
+                    <a href="#specializations" class="btn-hero">تصفح التخصصات</a>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=600&fit=crop" alt="ورش العمل">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title">ورش عمل احترافية</h1>
+                    <p class="hero-subtitle">طور مهاراتك مع خبرائنا</p>
+                    <a href="#workshop" class="btn-hero">سجل الآن</a>
+                </div>
+            </div>
+        </div>
+        <button class="hero-nav hero-prev" id="heroPrev">‹</button>
+        <button class="hero-nav hero-next" id="heroNext">›</button>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-number" data-target="5000">0</div>
+                    <div class="stat-label">طالب مستفيد</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📚</div>
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">ورشة عمل</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-label">نسبة الرضا %</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🎓</div>
+                    <div class="stat-number" data-target="20">0</div>
+                    <div class="stat-label">خبير مهني</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specializations Section -->
+    <section class="specializations" id="specializations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">التخصصات المهنية</h2>
+                <p class="section-subtitle">اكتشف التخصص المناسب لك من بين مجموعة متنوعة من المجالات</p>
+            </div>
+            
+            <div class="specializations-grid">
+                <!-- IT Specialization -->
+                <div class="spec-card" data-spec="it">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=300&fit=crop" alt="تقنية المعلومات">
+                    <div class="spec-content">
+                        <h3>تقنية المعلومات</h3>
+                        <p>عالم البرمجة والتطوير التقني</p>
+                        <button class="btn-secondary spec-btn">اعرف المزيد</button>
+                    </div>
+                </div>
+
+                <!-- Medicine Specialization -->
+                <div class="spec-card" data-spec="medicine">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=400&h=300&fit=crop" alt="الطب">
+                    <div class="spec-content">
+                        <h3>الطب والعلوم الصحية</h3>
+                        <p>رعاية صحة المجتمع</p>
+                        <button class="btn-secondary spec-btn">اعرف المزيد</button>
+                    </div>
+                </div>
+
+                <!-- Engineering Specialization -->
+                <div class="spec-card" data-spec="engineering">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=300&fit=crop" alt="الهندسة">
+                    <div class="spec-content">
+                        <h3>الهندسة</h3>
+                        <p>بناء المستقبل بالابتكار</p>
+                        <button class="btn-secondary spec-btn">اعرف المزيد</button>
+                    </div>
+                </div>
+
+                <!-- Design Specialization -->
+                <div class="spec-card" data-spec="design">
+                    <img src="https://images.unsplash.com/photo-1561070791252-1a6fd9ae45c7?w=400&h=300&fit=crop" alt="التصميم">
+                    <div class="spec-content">
+                        <h3>التصميم والإبداع</h3>
+                        <p>التعبير الفني والإبداعي</p>
+                        <button class="btn-secondary spec-btn">اعرف المزيد</button>
+                    </div>
+                </div>
+
+                <!-- Business Specialization -->
+                <div class="spec-card" data-spec="business">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=300&fit=crop" alt="إدارة الأعمال">
+                    <div class="spec-content">
+                        <h3>إدارة الأعمال</h3>
+                        <p>قيادة المشاريع والشركات</p>
+                        <button class="btn-secondary spec-btn">اعرف المزيد</button>
+                    </div>
+                </div>
+
+                <!-- Industry Specialization -->
+                <div class="spec-card" data-spec="industry">
+                    <img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=400&h=300&fit=crop" alt="الصناعة">
+                    <div class="spec-content">
+                        <h3>الصناعة والإنتاج</h3>
+                        <p>التصنيع والعمليات الإنتاجية</p>
+                        <button class="btn-secondary spec-btn">اعرف المزيد</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="specModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Workshop Section -->
+    <section class="workshop" id="workshop">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ورشة العمل</h2>
+                <p class="section-subtitle">سجل الآن في ورشة فن تسويق المحتوى واحترف التسويق الرقمي</p>
+            </div>
+            
+            <div class="workshop-content">
+                <div class="workshop-info">
+                    <div class="workshop-badge">ورشة مميزة</div>
+                    <h3>فن تسويق المحتوى</h3>
+                    <p>تعلم كيفية إنشاء محتوى جذاب وفعال يصل إلى جمهورك المستهدف ويحقق أهدافك التسويقية من خلال استراتيجيات مبتكرة وأدوات حديثة.</p>
+                    <ul class="workshop-features">
+                        <li><span class="feature-check">✓</span> استراتيجيات التسويق الرقمي الحديثة</li>
+                        <li><span class="feature-check">✓</span> إنشاء محتوى إبداعي يجذب الجمهور</li>
+                        <li><span class="feature-check">✓</span> تحليل الأداء وقياس النتائج</li>
+                        <li><span class="feature-check">✓</span> أدوات التسويق الاحترافية</li>
+                    </ul>
+                </div>
+                
+                <form class="workshop-form" id="workshopForm">
+                    <h3>سجل الآن</h3>
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="الاسم الكامل" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="رقم الجوال" required>
+                    </div>
+                    <div class="form-group">
+                        <select name="education" required>
+                            <option value="">المستوى التعليمي</option>
+                            <option value="ثانوي">ثانوي</option>
+                            <option value="جامعي">جامعي</option>
+                            <option value="دراسات عليا">دراسات عليا</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary">سجل الآن</button>
+                    <div class="form-message" id="workshopMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">تواصل معنا</h2>
+                <p class="section-subtitle">نحن هنا للإجابة على جميع استفساراتك ومساعدتك في اختيار مسارك المهني</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>📧 البريد الإلكتروني</h4>
+                        <p>muosb2008@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📱 رقم الجوال</h4>
+                        <p>0504352455</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📍 الموقع</h4>
+                        <p>تبوك، المملكة العربية السعودية</p>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="الاسم" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="رسالتك" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">إرسال</button>
+                    <div class="form-message" id="contactMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>مهنتي - تبوك</h3>
+                    <p>منصة توجيه مهني لمساعدتك في اختيار المسار المناسب لمستقبلك</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#specializations">التخصصات</a></li>
+                        <li><a href="test.html">الاختبار</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <p>📧 muosb2008@gmail.com</p>
+                    <p>📱 0504352455</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 مهنتي - تبوك. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
